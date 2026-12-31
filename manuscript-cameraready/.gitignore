@@ -1,0 +1,6 @@
+# Keep local correspondence, payment evidence and completed agreements out of Git.
+/111-email.txt
+/111-payment.pdf
+/111-copyright-filled*
+/111-copyright-signed*
+/111-copyright-SIGNED*
